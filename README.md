@@ -53,9 +53,14 @@ Smart contracts: [epic-nft-sm](https://github.com/duongptryu/epic-nft-sm) (Solid
 
 ### Stats
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=duongptryu&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=github_dark">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=duongptryu&layout=compact&hide_border=true&langs_count=8&theme=github_dark">
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=duongptryu&theme=github_dark">
+</p>
+
+<p align="center">
+  <img height="190" src="https://streak-stats.demolab.com/?user=duongptryu&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D">
+  <img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=duongptryu&theme=github_dark">
+  <img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=duongptryu&theme=github_dark">
 </p>
 
 ### Contact
